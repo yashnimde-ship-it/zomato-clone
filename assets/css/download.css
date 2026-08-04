@@ -1,0 +1,331 @@
+/* ==========================================================
+   DOWNLOAD SECTION  (Section 6)
+========================================================== */
+
+.download {
+    background: #fff;
+    padding: 180px 0 180px;
+}
+
+/* Wider container than default */
+.download .container {
+    width: min(calc(100% - 16px), 1500px);
+    max-width: unset;
+    margin-inline: auto;
+    padding: 0;
+}
+
+/* ==========================================================
+   CARD
+========================================================== */
+
+.download__card {
+    background: linear-gradient(135deg, #f0f7f6 0%, #fffdeb 60%, #fff5cc 100%);
+    border: 1.5px solid rgba(0, 64, 61, 0.18);
+    border-radius: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 80px;
+    padding: 90px 50px 90px 50px;
+    position: relative;
+    height: 650px;
+    overflow: hidden;   /* contain phone within rounded card at all desktop widths */
+}
+
+/* Subtle diagonal stripe on the right half */
+.download__card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 65%;
+    background-image: repeating-linear-gradient(
+        -48deg,
+        transparent,
+        transparent 22px,
+        rgba(0, 64, 61, 0.055) 22px,
+        rgba(0, 64, 61, 0.055) 23px
+    );
+    pointer-events: none;
+    border-radius: 0 28px 28px 0;
+}
+
+/* ==========================================================
+   CONTENT — LEFT
+========================================================== */
+
+.download__content {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+}
+
+.download__title {
+    font-size: 4rem;
+    font-weight: 800;
+    color: #1c1c1c;
+    line-height: 1.2;
+    margin-bottom: 24px;
+    white-space: nowrap;
+}
+
+.download__subtitle {
+    font-size: 1.6rem;
+    line-height: 1.7;
+    color: #6b7280;
+    margin-bottom: 52px;
+}
+
+.download__btns {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.download__btn {
+    display: block;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.download__btn:hover {
+    box-shadow: 0 10px 28px rgba(0, 64, 61, 0.25);
+}
+
+.download__btn img {
+    height: 72px;
+    width: auto;
+    border-radius: 10px;
+    display: block;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.download__btn:hover img {
+    transform: translateY(-6px) scale(1.04);
+}
+
+/* ==========================================================
+   PHONE MOCKUP — RIGHT
+   align-self: flex-end pins the phone's bottom to the card's
+   content bottom (60 px above the card border), so the card's
+   height is driven by the phone's natural height and the phone
+   sits fully inside the card.
+========================================================== */
+
+.download__phone-wrap {
+    position: relative;
+    z-index: 1;
+    width: 530px;       /* reduced from 575px (~7.8%) to keep within card */
+    flex-shrink: 0;
+    align-self: flex-end;
+    margin-bottom: -90px;
+    margin-left: auto;
+}
+
+.download__phone {
+    width: 100%;
+    display: block;
+}
+
+.download__screen {
+    position: absolute;
+    top: 25%;
+    left: 19%;
+    right: 19%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.download__qr-label {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #6b7280;
+    line-height: 1.6;
+}
+
+.download__qr {
+    width: 70%;
+    margin: 0 auto;
+    display: block;
+    border-radius: 8px;
+}
+
+/* ==========================================================
+   FLOATING ANIMATIONS
+========================================================== */
+
+@keyframes downloadPhoneFloat {
+    0%, 100% { transform: translateY(0); }
+    50%       { transform: translateY(-6px); }
+}
+
+@keyframes downloadQRFloat {
+    0%, 100% { transform: translateY(0); }
+    50%       { transform: translateY(-4px); }
+}
+
+/* ==========================================================
+   SCROLL REVEAL
+========================================================== */
+
+/* ==========================================================
+   ENTRY — initial hidden states
+========================================================== */
+
+.download__card::before {
+    opacity: 0;
+    transition: opacity 0.9s ease-out;
+    transition-delay: 0.1s;
+}
+
+.download__title {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.download__subtitle {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: 0.1s;
+}
+
+.download__btn:nth-child(1) {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.65s ease-out, transform 0.65s ease-out;
+    transition-delay: 0.2s;
+}
+
+.download__btn:nth-child(2) {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.65s ease-out, transform 0.65s ease-out;
+    transition-delay: 0.28s;
+}
+
+.download__phone-wrap {
+    opacity: 0;
+    transform: translateY(220px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+    transition-delay: 0.2s;
+    will-change: transform, opacity;
+}
+
+.download__screen {
+    opacity: 0;
+    transform: translateY(20px) scale(0.85);
+    transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: 1.2s;
+}
+
+/* ==========================================================
+   ENTRY — revealed states
+========================================================== */
+
+.download--visible .download__card::before {
+    opacity: 1;
+}
+
+.download--visible .download__title {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.download--visible .download__subtitle {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.download--visible .download__btn:nth-child(1),
+.download--visible .download__btn:nth-child(2) {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.download--visible .download__phone-wrap {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.download--visible .download__screen {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* ==========================================================
+   FLOATING — JS adds this class ~2000ms after entry
+========================================================== */
+
+.download--floating .download__phone-wrap {
+    animation: downloadPhoneFloat 6s ease-in-out infinite;
+}
+
+.download--floating .download__qr {
+    animation: downloadQRFloat 5s ease-in-out infinite;
+    animation-delay: 0.4s;
+}
+
+/* ==========================================================
+   SETTLED — JS adds this class ~1100ms after entry
+   Resets button transitions for responsive hover
+========================================================== */
+
+.download--settled .download__btn {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transition-delay: 0s;
+}
+
+/* ==========================================================
+   HOVER — QR (after .download--floating so animation:none wins)
+========================================================== */
+
+.download__qr {
+    cursor: default;
+    transition: transform 0.3s ease;
+}
+
+.download__qr:hover {
+    animation: none;
+    transform: scale(1.03);
+}
+
+/* ==========================================================
+   ACCESSIBILITY
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .download *,
+    .download *::before,
+    .download *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .download__card::before {
+        opacity: 1 !important;
+    }
+
+    .download__title,
+    .download__subtitle,
+    .download__phone-wrap,
+    .download__screen {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    .download__btn:nth-child(1),
+    .download__btn:nth-child(2) {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}

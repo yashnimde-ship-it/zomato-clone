@@ -1,0 +1,37 @@
+/* ==========================================================
+   WAITING — Mobile Responsive
+========================================================== */
+
+@media (max-width: 768px) {
+
+    .waiting {
+        padding: 90px 20px 110px;
+        border-radius: 36px 36px 0 0;
+        overflow: hidden;
+    }
+
+    .waiting .container {
+        max-width: 360px;
+        margin: auto;
+    }
+
+    .waiting__title {
+        font-size: 2.9rem;
+        line-height: 1.15;
+        text-align: center;
+        margin-bottom: 26px;
+    }
+
+    .waiting__description {
+        max-width: 310px;
+        margin: 0 auto 60px;
+        text-align: center;
+        font-size: 1.08rem;
+        line-height: 1.65;
+    }
+
+    .waiting__phone {
+        display: none;
+    }
+
+}

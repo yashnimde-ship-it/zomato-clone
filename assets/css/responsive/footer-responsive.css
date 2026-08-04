@@ -1,0 +1,355 @@
+/* ==========================================================
+   FOOTER — Mobile Responsive
+   All rules are inside media queries. Desktop is untouched.
+========================================================== */
+
+/* ==========================================================
+   ≤ 768px — core mobile layout
+========================================================== */
+
+@media (max-width: 768px) {
+
+    /* ── Section ─────────────────────────────────────────── */
+
+    .footer {
+        padding: 48px 0 40px;
+    }
+
+    /* ── Logo ─────────────────────────────────────────────── */
+
+    .footer__logo-row {
+        margin-bottom: 40px;
+
+        /* Entry animation: initial state */
+        opacity: 0;
+        transform: translateY(28px);
+        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        transition-delay: 0s;
+    }
+
+    .footer__logo {
+        height: 48px;
+    }
+
+    /* ── Grid: two equal columns ──────────────────────────── */
+
+    .footer__grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto auto;
+        gap: 32px 16px;
+        align-items: start;
+        margin-bottom: 48px;
+    }
+
+    /* Left column — Eternal → For Restaurants → For Delivery Partners */
+    .footer__col:nth-child(1) { grid-column: 1; grid-row: 1; }
+    .footer__col:nth-child(2) { grid-column: 1; grid-row: 2; }
+    .footer__col:nth-child(3) { grid-column: 1; grid-row: 3; }
+
+    /* Right column — Learn More → Social Links
+       col 5 spans rows 2–3 so its height is distributed across
+       both rows, preventing row 2 from growing taller than
+       For Restaurants and pushing For Delivery Partners down */
+    .footer__col:nth-child(4) { grid-column: 2; grid-row: 1; }
+    .footer__col:nth-child(5) { grid-column: 2; grid-row: 2 / 4; }
+
+    /* ── Column entry animations ──────────────────────────── */
+
+    /* Paired row-by-row stagger: left+right columns at the
+       same row fade in together, row by row top to bottom */
+    .footer__col {
+        opacity: 0;
+        transform: translateY(24px);
+        transition: opacity 0.55s ease-out, transform 0.55s ease-out;
+    }
+
+    .footer__col:nth-child(1),
+    .footer__col:nth-child(4) { transition-delay: 0.06s; }
+
+    .footer__col:nth-child(2),
+    .footer__col:nth-child(5) { transition-delay: 0.17s; }
+
+    .footer__col:nth-child(3)  { transition-delay: 0.28s; }
+
+    /* ── Typography ───────────────────────────────────────── */
+
+    .footer__col-heading {
+        font-size: 1.5rem;
+        margin-bottom: 18px;
+    }
+
+    .footer__links {
+        gap: 14px;
+    }
+
+    .footer__links a {
+        font-size: 1.05rem;
+        line-height: 1.65;
+    }
+
+    /* Disable hover glow on touch devices */
+    .footer__links a:hover {
+        color: #c8c8c8;
+        text-shadow: none;
+    }
+
+    /* ── Social icons ─────────────────────────────────────── */
+
+    .footer__socials {
+        flex-wrap: wrap;
+        gap: 7px;
+        margin-bottom: 14px;
+    }
+
+    .footer__social {
+        width: 36px;
+        height: 36px;
+        font-size: 0.75rem;
+    }
+
+    /* Disable hover glow on touch */
+    .footer__social:hover {
+        border-color: rgba(255, 255, 255, 0.28);
+        background: transparent;
+        box-shadow: none;
+    }
+
+    /* ── Store buttons ────────────────────────────────────── */
+
+    .footer__store-btns {
+        gap: 12px;
+    }
+
+    .footer__store-btn img {
+        width: 100%;
+        height: 52px;
+    }
+
+    /* Disable lift hover on touch */
+    .footer__store-btn:hover {
+        transform: none;
+        box-shadow: none;
+    }
+
+    /* ── Divider ──────────────────────────────────────────── */
+
+    .footer__divider {
+        margin-bottom: 24px;
+    }
+
+    /* ── Copyright ────────────────────────────────────────── */
+
+    .footer__copyright {
+        font-size: 0.82rem;
+        line-height: 1.78;
+        text-align: center;
+        max-width: 100%;
+
+        /* Entry animation: initial state */
+        opacity: 0;
+        transition: opacity 0.5s ease-out;
+        transition-delay: 0.4s;
+    }
+
+    .footer__copyright a:hover {
+        color: #8b8b8b;
+        text-shadow: none;
+    }
+
+    /* ── Revealed states ──────────────────────────────────── */
+
+    .footer--visible .footer__logo-row {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .footer--visible .footer__col {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .footer--visible .footer__copyright {
+        opacity: 1;
+    }
+
+}
+
+/* ==========================================================
+   ≤ 480px — small phones
+========================================================== */
+
+@media (max-width: 480px) {
+
+    .footer {
+        padding: 42px 0 36px;
+    }
+
+    .footer__logo-row {
+        margin-bottom: 36px;
+    }
+
+    .footer__logo {
+        height: 44px;
+    }
+
+    .footer__grid {
+        gap: 32px 14px;
+        margin-bottom: 42px;
+    }
+
+    .footer__col-heading {
+        font-size: 1.3rem;
+        margin-bottom: 16px;
+    }
+
+    .footer__links {
+        gap: 12px;
+    }
+
+    .footer__links a {
+        font-size: 0.98rem;
+    }
+
+    .footer__social {
+        width: 34px;
+        height: 34px;
+        font-size: 0.72rem;
+    }
+
+    .footer__store-btn img {
+        height: 48px;
+    }
+
+    .footer__copyright {
+        font-size: 0.8rem;
+    }
+
+}
+
+/* ==========================================================
+   ≤ 375px — iPhone SE and similar
+========================================================== */
+
+@media (max-width: 375px) {
+
+    .footer {
+        padding: 38px 0 32px;
+    }
+
+    .footer__logo-row {
+        margin-bottom: 32px;
+    }
+
+    .footer__logo {
+        height: 40px;
+    }
+
+    .footer__grid {
+        gap: 26px 12px;
+        margin-bottom: 36px;
+    }
+
+    .footer__col-heading {
+        font-size: 1.15rem;
+        margin-bottom: 14px;
+    }
+
+    .footer__links {
+        gap: 10px;
+    }
+
+    .footer__links a {
+        font-size: 0.9rem;
+    }
+
+    .footer__social {
+        width: 32px;
+        height: 32px;
+        font-size: 0.68rem;
+    }
+
+    .footer__socials {
+        gap: 6px;
+    }
+
+    .footer__store-btn img {
+        height: 46px;
+    }
+
+    .footer__copyright {
+        font-size: 0.78rem;
+    }
+
+}
+
+/* ==========================================================
+   ≤ 320px — very small screens
+========================================================== */
+
+@media (max-width: 320px) {
+
+    .footer {
+        padding: 32px 0 28px;
+    }
+
+    .footer__logo-row {
+        margin-bottom: 28px;
+    }
+
+    .footer__logo {
+        height: 36px;
+    }
+
+    .footer__grid {
+        gap: 22px 10px;
+        margin-bottom: 30px;
+    }
+
+    .footer__col-heading {
+        font-size: 1rem;
+        margin-bottom: 12px;
+    }
+
+    .footer__links {
+        gap: 8px;
+    }
+
+    .footer__links a {
+        font-size: 0.82rem;
+    }
+
+    .footer__social {
+        width: 30px;
+        height: 30px;
+        font-size: 0.64rem;
+    }
+
+    .footer__socials {
+        gap: 5px;
+    }
+
+    .footer__store-btn img {
+        height: 44px;
+    }
+
+    .footer__copyright {
+        font-size: 0.74rem;
+    }
+
+}
+
+/* ==========================================================
+   Reduced motion — disable all footer entry animations
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) and (max-width: 768px) {
+
+    .footer__logo-row,
+    .footer__col,
+    .footer__copyright {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+
+}

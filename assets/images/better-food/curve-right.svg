@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 800" fill="none">
+    <!-- Green curve -->
+    <path d="M600 0 C 350 150, 250 450, 600 700 Z" fill="#00403d" opacity="0.08"/>
+    <!-- Yellow curve -->
+    <path d="M600 100 C 400 220, 320 380, 600 600 Z" fill="#ffcc00" opacity="0.12"/>
+</svg>

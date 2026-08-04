@@ -1,0 +1,244 @@
+/* ==========================================================
+   GOLD — Mobile Responsive
+   All rules are inside media queries. Desktop is untouched.
+========================================================== */
+
+/* ==========================================================
+   ≤ 768px  — core mobile layout
+========================================================== */
+
+@media (max-width: 768px) {
+
+    /* ── Waves ────────────────────────────────────────────── */
+
+    /* Compress the SVG wave height so the transition zone is
+       proportional to a narrower viewport */
+    .gold__wave svg {
+        height: 70px;
+    }
+
+    /* ── Coins ────────────────────────────────────────────── */
+
+    /* Base size for all coins — each one is overridden below */
+    .gold__coin {
+        width: 95px;
+    }
+
+    /* Top-left: partially clipped at viewport left edge */
+    .gold__coin--tl {
+        top: 55px;
+        left: -22px;
+        width: 95px;
+    }
+
+    /* Top-right: partially clipped at viewport top/right edge */
+    .gold__coin--tr {
+        top: 25px;
+        right: -18px;
+        width: 100px;
+    }
+
+    /* Bottom-right: partially clipped at viewport bottom/right */
+    .gold__coin--br {
+        bottom: 30px;
+        right: -14px;
+        width: 82px;
+    }
+
+    /* ── Content ──────────────────────────────────────────── */
+
+    .gold__content {
+        padding: 40px 20px 60px;
+    }
+
+    /* ── Zomato wordmark ──────────────────────────────────── */
+
+    .gold__zomato-logo {
+        height: 26px;
+        margin-bottom: 14px;
+    }
+
+    /* ── GOLD title image ─────────────────────────────────── */
+
+    .gold__title {
+        width: 220px;
+        margin-bottom: 20px;
+    }
+
+    /* ── Tagline ──────────────────────────────────────────── */
+
+    .gold__tagline {
+        font-size: 1.1rem;
+        line-height: 1.55;
+        margin-bottom: 30px;
+    }
+
+    /* ── Benefits label ───────────────────────────────────── */
+
+    .gold__benefits-label {
+        font-size: 0.82rem;
+        letter-spacing: 0.2em;
+        margin-bottom: 26px;
+    }
+
+    /* ── Benefits: two cards side-by-side ────────────────── */
+
+    .gold__benefits {
+        flex-direction: row;   /* keep the two cards side-by-side */
+        align-items: stretch;  /* equal card heights */
+        gap: 12px;
+        width: 100%;
+    }
+
+    /* Each card: vertical stack with rounded border */
+    .gold__benefit {
+        flex: 1;
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+        padding: 22px 10px 20px;
+
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(201, 168, 76, 0.40);
+        border-radius: 16px;
+    }
+
+    /* Icon circle */
+    .gold__benefit-icon-wrap {
+        width: 72px;
+        height: 72px;
+        flex-shrink: 0;
+    }
+
+    .gold__benefit-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    /* Text block: center-aligned on mobile */
+    .gold__benefit-text {
+        text-align: center;
+    }
+
+    .gold__benefit-text strong {
+        font-size: 1rem;
+        margin-bottom: 6px;
+    }
+
+    .gold__benefit-text span {
+        font-size: 0.82rem;
+        line-height: 1.5;
+    }
+
+    /* Entry animation: override translateX slides with a
+       symmetrical fade-up so cards don't clip the card border */
+    .gold__benefit:nth-child(1) {
+        transform: translateY(40px);
+    }
+
+    .gold__benefit:nth-child(2) {
+        transform: translateY(40px);
+    }
+
+    /* Revealed state stays the same (translateX(0) == translateY(0) == origin) */
+    .gold--visible .gold__benefit:nth-child(1),
+    .gold--visible .gold__benefit:nth-child(2) {
+        transform: translateY(0);
+    }
+
+}
+
+/* ==========================================================
+   ≤ 480px  — small phones
+========================================================== */
+
+@media (max-width: 480px) {
+
+    .gold__wave svg {
+        height: 60px;
+    }
+
+    .gold__coin     { width: 84px; }
+    .gold__coin--tl { width: 84px; left: -18px; top: 48px; }
+    .gold__coin--tr { width: 88px; right: -14px; top: 22px; }
+    .gold__coin--br { width: 72px; right: -12px; bottom: 26px; }
+
+    .gold__title {
+        width: 200px;
+        margin-bottom: 16px;
+    }
+
+    .gold__tagline {
+        font-size: 1rem;
+        margin-bottom: 24px;
+    }
+
+    .gold__benefits-label {
+        font-size: 0.76rem;
+        margin-bottom: 20px;
+    }
+
+    .gold__benefit {
+        padding: 18px 8px 16px;
+        gap: 12px;
+    }
+
+    .gold__benefit-icon-wrap {
+        width: 64px;
+        height: 64px;
+    }
+
+    .gold__benefit-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    .gold__benefit-text strong { font-size: 0.92rem; }
+    .gold__benefit-text span   { font-size: 0.76rem; }
+
+}
+
+/* ==========================================================
+   ≤ 375px  — iPhone SE and similar
+========================================================== */
+
+@media (max-width: 375px) {
+
+    .gold__coin     { width: 76px; }
+    .gold__coin--tl { width: 76px; left: -16px; }
+    .gold__coin--tr { width: 80px; right: -12px; }
+    .gold__coin--br { width: 64px; right: -10px; }
+
+    .gold__title { width: 185px; }
+
+    .gold__benefit { padding: 16px 8px 14px; }
+
+    .gold__benefit-text strong { font-size: 0.86rem; }
+    .gold__benefit-text span   { font-size: 0.72rem; }
+
+}
+
+/* ==========================================================
+   ≤ 320px  — very small screens
+========================================================== */
+
+@media (max-width: 320px) {
+
+    .gold__coin     { width: 68px; }
+    .gold__coin--tl { width: 68px; left: -14px; }
+    .gold__coin--tr { width: 72px; right: -10px; }
+    .gold__coin--br { width: 58px; right: -8px; }
+
+    .gold__title { width: 170px; }
+
+    .gold__content { padding: 32px 16px 48px; }
+
+    .gold__benefit { padding: 14px 6px 12px; gap: 10px; }
+
+    .gold__benefit-icon-wrap { width: 58px; height: 58px; }
+    .gold__benefit-icon      { width: 38px; height: 38px; }
+
+    .gold__benefit-text strong { font-size: 0.82rem; }
+    .gold__benefit-text span   { font-size: 0.68rem; }
+
+}

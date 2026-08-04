@@ -1,0 +1,263 @@
+/* ==========================================================
+   DOWNLOAD — Mobile Responsive
+   All rules are inside media queries. Desktop is untouched.
+========================================================== */
+
+/* ── Default: mobile-only image hidden on all screens ───── */
+
+.download__phone-mobile {
+    display: none;
+}
+
+/* ==========================================================
+   ≤ 768px  — core mobile layout
+========================================================== */
+
+@media (max-width: 768px) {
+
+    /* ── Section ─────────────────────────────────────────── */
+
+    /* Top padding = white canvas for the phone to float above card.
+       Must be at least as tall as the phone's above-card portion. */
+    .download {
+        padding: 160px 0 0;
+    }
+
+    .download .container {
+        width: 100%;
+        padding: 0;
+    }
+
+    /* ── Card: column, centered, large rounded top ────────── */
+
+    .download__card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: auto;
+        padding: 0 32px 96px;
+        gap: 0;
+        border-radius: 44px 44px 0 0;
+        overflow: visible;   /* lets phone peek above card top */
+    }
+
+    /* Hide the diagonal stripe on mobile */
+    .download__card::before {
+        display: none;
+    }
+
+    /* ── Desktop phone + QR: hidden ──────────────────────── */
+
+    .download__phone-wrap {
+        display: none;
+    }
+
+    /* ── Mobile phone mockup ──────────────────────────────── */
+
+    /* Negative margin-top = amount of phone above card's top edge.
+       Set to ~45% of rendered phone height for a prominent overlap. */
+    .download__phone-mobile {
+        display: block;
+        width: 380px;
+        margin-top: -175px;
+        margin-bottom: 56px;
+        position: relative;
+        z-index: 2;
+
+        /* Entry animation — mirrors the desktop phone's fade-up */
+        opacity: 0;
+        transform: translateY(50px);
+        transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+                    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        transition-delay: 0.05s;
+    }
+
+    .download--visible .download__phone-mobile {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    /* ── Content ──────────────────────────────────────────── */
+
+    .download__content {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .download__title {
+        font-size: 2.2rem;
+        font-weight: 800;
+        white-space: normal;
+        margin-bottom: 20px;
+    }
+
+    .download__subtitle {
+        font-size: 1.1rem;
+        line-height: 1.8;
+        max-width: 295px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 44px;
+    }
+
+    /* Let subtitle reflow naturally instead of using the <br> */
+    .download__subtitle br {
+        display: none;
+    }
+
+    /* ── Buttons: side-by-side, centered ─────────────────── */
+
+    .download__btns {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .download__btn img {
+        height: 60px;
+    }
+
+    /* Disable the hover 3D-lift — awkward on touch */
+    .download__btn:hover img {
+        transform: none;
+    }
+
+    .download__btn:hover {
+        box-shadow: none;
+    }
+
+}
+
+/* ==========================================================
+   ≤ 480px  — small phones
+========================================================== */
+
+@media (max-width: 480px) {
+
+    .download {
+        padding-top: 148px;
+    }
+
+    .download__card {
+        padding: 0 26px 84px;
+        border-radius: 40px 40px 0 0;
+    }
+
+    .download__phone-mobile {
+        width: 340px;
+        margin-top: -158px;
+        margin-bottom: 50px;
+    }
+
+    .download__title {
+        font-size: 2rem;
+        margin-bottom: 18px;
+    }
+
+    .download__subtitle {
+        font-size: 1.06rem;
+        line-height: 1.78;
+        max-width: 278px;
+        margin-bottom: 40px;
+    }
+
+    .download__btns {
+        gap: 16px;
+    }
+
+    .download__btn img {
+        height: 56px;
+    }
+
+}
+
+/* ==========================================================
+   ≤ 375px  — iPhone SE and similar
+========================================================== */
+
+@media (max-width: 375px) {
+
+    .download {
+        padding-top: 128px;
+    }
+
+    .download__card {
+        padding: 0 22px 74px;
+        border-radius: 36px 36px 0 0;
+    }
+
+    .download__phone-mobile {
+        width: 298px;
+        margin-top: -140px;
+        margin-bottom: 44px;
+    }
+
+    .download__title {
+        font-size: 1.82rem;
+        margin-bottom: 16px;
+    }
+
+    .download__subtitle {
+        font-size: 0.99rem;
+        line-height: 1.76;
+        max-width: 252px;
+        margin-bottom: 36px;
+    }
+
+    .download__btns {
+        gap: 12px;
+    }
+
+    .download__btn img {
+        height: 52px;
+    }
+
+}
+
+/* ==========================================================
+   ≤ 320px  — very small screens
+========================================================== */
+
+@media (max-width: 320px) {
+
+    .download {
+        padding-top: 108px;
+    }
+
+    .download__card {
+        padding: 0 18px 64px;
+        border-radius: 30px 30px 0 0;
+    }
+
+    .download__phone-mobile {
+        width: 260px;
+        margin-top: -122px;
+        margin-bottom: 38px;
+    }
+
+    .download__title {
+        font-size: 1.62rem;
+        margin-bottom: 14px;
+    }
+
+    .download__subtitle {
+        font-size: 0.92rem;
+        line-height: 1.72;
+        max-width: 228px;
+        margin-bottom: 30px;
+    }
+
+    /* Stack buttons vertically on very small screens */
+    .download__btns {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .download__btn img {
+        height: 50px;
+        width: 192px;
+        object-fit: cover;
+    }
+
+}

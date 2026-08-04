@@ -1,0 +1,41 @@
+/* ==========================================
+   HERO ANIMATIONS
+========================================== */
+
+.hero__content{
+    animation: heroFade 0.9s ease;
+}
+
+@keyframes heroFade{
+
+    from{
+        opacity:0;
+        transform:translate(-50%,-40%);
+    }
+
+    to{
+        opacity:1;
+        transform:translate(-50%,-50%);
+    }
+
+}
+
+/* ==========================================
+   SCROLL ANIMATION
+========================================== */
+
+.hero__scroll{
+    animation: scrollFloat 2.5s ease-in-out infinite;
+}
+
+@keyframes scrollFloat{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+}

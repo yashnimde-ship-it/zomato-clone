@@ -1,0 +1,266 @@
+/* ==========================================================
+   BETTER FOOD - MOBILE
+========================================================== */
+
+@media (max-width:768px){
+
+.better-food{
+    min-height:1180px;
+    padding:70px 0 120px;
+    border-radius:32px 32px 0 0;
+    overflow:hidden;
+}
+
+.better-food .container{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    position:relative;
+}
+
+.better-food__curve-wrap{
+    display:none;
+}
+
+/* ---------------- Content ---------------- */
+
+.better-food__content{
+    margin-top:120px;
+    max-width:300px;
+    text-align:center;
+    z-index:5;
+}
+
+.better-food__title{
+    font-size:2.8rem;
+    line-height:1.15;
+}
+
+.better-food__description{
+    margin-top:22px;
+    font-size:1.08rem;
+    line-height:1.65;
+}
+
+/* ---------------- Decorations ---------------- */
+
+.better-food__burger-wrap{
+    left:-12px;
+    top:215px;
+}
+
+.better-food__burger{
+    width:128px;
+}
+
+.better-food__momos-wrap{
+    right:8px;
+    top:70px;
+}
+
+.better-food__momos{
+    width:110px;
+}
+
+.better-food__pizza-wrap{
+    right:20px;
+    top:450px;
+}
+
+.better-food__pizza{
+    width:138px;
+}
+
+.better-food__mint-wrap{
+    left:86px;
+    top:78px;
+}
+
+.better-food__mint{
+    width:22px;
+}
+
+.better-food__tomato-left-wrap{
+    left:40px;
+    top:600px;
+}
+
+.better-food__tomato-right-wrap{
+    right:42px;
+    top:355px;
+}
+
+.better-food__tomato-left,
+.better-food__tomato-right{
+    width:34px;
+}
+
+/* ---------------- Stats ---------------- */
+
+.better-food__stats{
+
+    position:relative;
+
+    width:100%;
+
+    height:330px;
+
+    margin-top:110px;
+
+    display:block;
+
+    background:none;
+
+    border:none;
+
+    box-shadow:none;
+
+    padding:0;
+
+}
+
+.better-food__divider{
+    display:none;
+}
+
+.better-food__stat{
+
+
+    position:absolute;
+
+    width: 300px;
+
+    min-height:88px;
+
+    padding:18px 20px;
+
+    background:#fff;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 24px rgba(0,0,0,.10);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    overflow:hidden;
+
+}
+
+/* Restaurant */
+
+.better-food__stat:nth-child(1){
+
+      top:0;
+
+    left:35px;
+
+    width:225px;
+
+}
+
+/* Cities */
+
+.better-food__stat:nth-child(3){
+
+    top:92px;
+
+    right:18px;
+
+    transform:rotate(8deg);
+
+}
+
+/* Orders */
+
+.better-food__stat:nth-child(5){
+
+    top:170px;          /* moved upward */
+
+    left:55px;
+
+    width:235px;        /* wider */
+
+    min-height:82px;    /* shorter */
+
+}
+
+.better-food__stat-text{
+
+    flex:1;
+
+}
+
+.better-food__stat-number{
+
+    font-size:1.9rem;
+
+    line-height:1;
+
+}
+
+.better-food__stat-label{
+
+    font-size:.95rem;
+
+    line-height:1.3;
+
+}
+
+.better-food__stat-icon{
+
+    width:42px;
+
+    height:42px;
+
+    object-fit:contain;
+
+    flex-shrink:0;
+
+    margin-left: 0;
+
+}
+
+}
+
+/* =======================
+   Small Phones
+======================= */
+
+@media (max-width:430px){
+
+.better-food{
+
+    min-height:1120px;
+
+}
+
+.better-food__title{
+
+    font-size:2.55rem;
+
+}
+
+.better-food__description{
+
+    font-size:1rem;
+
+}
+
+.better-food__stat{
+
+    width:195px;
+
+}
+
+.better-food__stat:nth-child(5){
+
+    width:210px;
+
+}
+
+}

@@ -1,0 +1,57 @@
+/* ==========================================
+   DESIGN TOKENS
+========================================== */
+
+:root {
+
+    /* Brand */
+    --color-primary: #00403d;
+    --color-primary-hover: #002d2b;
+    --color-accent: #ffcc00;
+    --color-accent-hover: #e6b800;
+
+    /* Neutral */
+    --color-white: #ffffff;
+    --color-black: #000000;
+
+    /* Text */
+    --color-heading: #1c1c1c;
+    --color-text: #4f4f4f;
+    --color-muted: #696969;
+
+    /* Background */
+    --color-bg: #ffffff;
+    --color-surface: #ffffff;
+    --color-border: #e8e8e8;
+
+    /* Shadows */
+    --shadow-sm: 0 2px 8px rgba(28, 28, 28, 0.06);
+    --shadow-md: 0 8px 24px rgba(28, 28, 28, 0.10);
+    --shadow-lg: 0 18px 45px rgba(28, 28, 28, 0.15);
+
+    /* Radius */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+
+    /* Container */
+    --container-width: 1100px;
+    --container-padding: 20px;
+
+    /* Typography */
+    --font-family: "Nunito Sans", sans-serif;
+
+    --fs-hero: clamp(2.3rem, 5vw, 3.8rem);
+    --fs-h1: clamp(2rem, 4vw, 3rem);
+    --fs-h2: clamp(1.7rem, 3vw, 2.5rem);
+    --fs-h3: 1.35rem;
+
+    --fs-body: 1rem;
+    --fs-small: .92rem;
+
+    /* Transition */
+
+    --transition: .35s ease;
+
+}

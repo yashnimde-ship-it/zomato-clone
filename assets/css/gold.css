@@ -1,0 +1,417 @@
+/* ==========================================================
+   GOLD SECTION
+========================================================== */
+
+.gold {
+    position: relative;
+    background: #000;
+    opacity: 0;
+    transition: opacity 0.5s ease-out;
+}
+
+/* Hex-grid background pattern */
+.gold::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='140'%3E%3Cpath d='M40 2L78 22V62L40 82L2 62V22Z M40 82V140 M2 62L2 140 M78 62L78 140 M2 140L40 118L78 140' fill='none' stroke='%23c9a84c' stroke-width='0.9' opacity='0.18'/%3E%3C/svg%3E");
+    background-size: 80px 140px;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0;
+    transition: opacity 1.2s ease-out;
+    transition-delay: 0.3s;
+}
+
+/* ==========================================================
+   WAVES
+========================================================== */
+
+.gold__wave {
+    position: relative;
+    z-index: 2;
+    line-height: 0;
+}
+
+.gold__wave svg {
+    display: block;
+    width: 100%;
+    height: 180px;
+}
+
+/* ==========================================================
+   COINS
+========================================================== */
+
+.gold__coin {
+    position: absolute;
+    z-index: 3;
+    cursor: default;
+    transition: transform 0.3s ease;
+}
+
+.gold__coin--tl {
+    top: 50px;
+    left: 10px;
+    width: 270px;
+}
+
+.gold__coin--tr {
+    top: -20px;
+    right: 30px;
+    width: 273px;
+}
+
+.gold__coin--br {
+    bottom: -40px;
+    right: 88px;
+    width: 250px;
+}
+
+@keyframes coinFloat {
+    0%, 100% { transform: translateY(0); }
+    50%       { transform: translateY(-12px); }
+}
+
+@keyframes coinFloatTL {
+    0%, 100% { transform: rotate(-8deg) translateY(0); }
+    50%       { transform: rotate(-8deg) translateY(-12px); }
+}
+
+@keyframes coinFloatTR {
+    0%, 100% { transform: rotate(8deg) translateY(0); }
+    50%       { transform: rotate(8deg) translateY(-12px); }
+}
+
+/* ==========================================================
+   CONTENT
+========================================================== */
+
+.gold__content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 150px 0 170px;
+}
+
+.gold__zomato-logo {
+    height: 36px;
+    display: block;
+    margin: 0 auto 16px;
+    object-fit: contain;
+}
+
+.gold__title {
+    width: clamp(260px, 34vw, 480px);
+    display: block;
+    margin: 0 auto 32px;
+}
+
+.gold__tagline {
+    font-size: 1.45rem;
+    line-height: 1.6;
+    font-weight: 700;
+    margin-bottom: 56px;
+    background: linear-gradient(
+        180deg,
+        #f7e98e 0%,
+        #e0b840 20%,
+        #f7e98e 42%,
+        #c9a84c 62%,
+        #f0d060 80%,
+        #a8781e 100%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ==========================================================
+   GOLD BENEFITS LABEL
+========================================================== */
+
+.gold__benefits-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 1.1rem;
+    font-weight: 800;
+    letter-spacing: 0.28em;
+    color: #c9a84c;
+    text-transform: uppercase;
+    margin-bottom: 52px;
+}
+
+/* ==========================================================
+   BENEFIT ROWS
+========================================================== */
+
+.gold__benefits {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 160px;
+}
+
+.gold__benefit {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.gold__benefit-icon-wrap {
+    width: 82px;
+    height: 82px;
+    border-radius: 50%;
+    background: rgba(255,255,255,.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: box-shadow 0.3s ease;
+}
+
+.gold__benefit-icon {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.gold__benefit-text {
+    text-align: left;
+}
+
+.gold__benefit-text strong {
+    display: block;
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.gold__benefit-text span {
+    color: rgba(255,255,255,.45);
+    font-size: 1.15rem;
+}
+
+/* ==========================================================
+   HOVER — coins
+========================================================== */
+
+.gold__coin:hover {
+    animation: none;
+    transform: scale(1.04);
+}
+
+/* ==========================================================
+   HOVER — benefit cards
+========================================================== */
+
+.gold__benefit:hover .gold__benefit-icon-wrap {
+    box-shadow: 0 8px 24px rgba(201, 168, 76, 0.3);
+}
+
+.gold__benefit:hover .gold__benefit-icon {
+    transform: scale(1.1);
+}
+
+/* ==========================================================
+   SCROLL REVEAL
+========================================================== */
+
+/* ==========================================================
+   ENTRY — initial hidden states
+========================================================== */
+
+.gold__zomato-logo {
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+    transition-delay: 0.3s;
+}
+
+.gold__title {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    transition-delay: 0.45s;
+}
+
+.gold__tagline {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+    transition-delay: 0.6s;
+}
+
+.gold__benefits-label {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+    transition-delay: 0.75s;
+}
+
+.gold__benefit:nth-child(1) {
+    opacity: 0;
+    transform: translateX(-80px);
+    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+    transition-delay: 0.9s;
+}
+
+.gold__benefit:nth-child(2) {
+    opacity: 0;
+    transform: translateX(80px);
+    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+    transition-delay: 1.05s;
+}
+
+.gold__coin--tr {
+    opacity: 0;
+    transform: translate3d(100px, -80px, 0);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    transition-delay: 0.2s;
+}
+
+.gold__coin--tl {
+    opacity: 0;
+    transform: translate3d(-80px, -60px, 0);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    transition-delay: 0.4s;
+}
+
+.gold__coin--br {
+    opacity: 0;
+    transform: translateY(80px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    transition-delay: 0.6s;
+}
+
+/* ==========================================================
+   ENTRY — revealed states
+========================================================== */
+
+.gold--visible {
+    opacity: 1;
+}
+
+.gold--visible::before {
+    opacity: 1;
+}
+
+.gold--visible .gold__zomato-logo {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.gold--visible .gold__title {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.gold--visible .gold__tagline {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.gold--visible .gold__benefits-label {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.gold--visible .gold__benefit:nth-child(1) {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.gold--visible .gold__benefit:nth-child(2) {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.gold--visible .gold__coin--tr {
+    opacity: 1;
+    transform: rotate(8deg) translateY(0);
+}
+
+.gold--visible .gold__coin--tl {
+    opacity: 1;
+    transform: rotate(-8deg) translateY(0);
+}
+
+.gold--visible .gold__coin--br {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==========================================================
+   FLOATING — JS adds this class ~1600ms after entry
+========================================================== */
+
+.gold--floating .gold__coin--tl {
+    animation: coinFloatTL 6s ease-in-out infinite;
+}
+
+.gold--floating .gold__coin--tr {
+    animation: coinFloatTR 8s ease-in-out infinite;
+    animation-delay: 0.5s;
+}
+
+.gold--floating .gold__coin--br {
+    animation: coinFloat 10s ease-in-out infinite;
+    animation-delay: 1.2s;
+}
+
+/* ==========================================================
+   SETTLED — JS adds this class ~2100ms after entry
+   Resets benefit transitions for responsive hover
+========================================================== */
+
+.gold--settled .gold__benefit {
+    transition: transform 0.3s ease;
+    transition-delay: 0s;
+    cursor: default;
+}
+
+.gold--settled .gold__benefit:hover {
+    transform: translateY(-6px) scale(1.02);
+}
+
+/* ==========================================================
+   ACCESSIBILITY
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .gold *,
+    .gold *::before,
+    .gold *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .gold {
+        opacity: 1 !important;
+    }
+
+    .gold::before {
+        opacity: 1 !important;
+    }
+
+    .gold__zomato-logo,
+    .gold__title,
+    .gold__tagline,
+    .gold__benefits-label,
+    .gold__benefit:nth-child(1),
+    .gold__benefit:nth-child(2),
+    .gold__coin--tl,
+    .gold__coin--tr,
+    .gold__coin--br {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    .gold__coin--tr { transform: rotate(8deg) !important; }
+    .gold__coin--tl { transform: rotate(-8deg) !important; }
+}

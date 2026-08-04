@@ -1,0 +1,25 @@
+/* Base */
+@import url("./variables.css");
+@import url("./utils.css");
+
+/* Sections */
+@import url("./hero.css");
+@import url("./better-food.css");
+@import url("./waiting.css");
+@import url("./gold.css");
+@import url("./brands.css");
+@import url("./download.css");
+@import url("./footer.css");
+
+/* Animations */
+@import url("./animations.css");
+
+/* Responsive */
+@import url("./responsive/hero-responsive.css");
+@import url("./responsive/better-food-responsive.css");
+@import url("./responsive/waiting-responsive.css");
+@import url("./responsive/gold-responsive.css");
+@import url("./responsive/brands-responsive.css");
+@import url("./responsive/download-responsive.css");
+@import url("./responsive/footer-responsive.css");
+@import url("./mobile-banner.css");

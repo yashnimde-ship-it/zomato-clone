@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Zomato Clone</title>
+    <meta name="description" content="Pixel-perfect frontend recreation of the Zomato landing page using HTML, CSS and JavaScript.">
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/favicon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@200;300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- ==========================================
+         HERO
+    ========================================== -->
+    <header class="hero">
+
+        <video class="hero__video" autoplay muted loop playsinline preload="auto">
+            <source src="assets/videos/hero.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero__overlay"></div>
+
+        <!-- Top Navigation Bar -->
+        <nav class="hero__top-bar">
+            <div class="hero__top-bar-left">
+                <a href="https://www.zomato.com/mobile" class="top-bar-link" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-solid fa-mobile-screen-button"></i> Get the App
+                </a>
+            </div>
+            <div class="hero__top-bar-right" id="navAuthLinks">
+                <a href="auth/login.html" class="top-bar-link">Log in</a>
+                <a href="auth/login.html?signup=true" class="top-bar-link top-bar-link--signup">Sign up</a>
+            </div>
+        </nav>
+
+        <div class="hero__content">
+
+            <img src="assets/images/logos/logo-white.png" alt="Zomato" class="hero__logo">
+
+            <h1 class="hero__title">
+                India's #1<br>
+                food delivery app
+            </h1>
+
+            <p class="hero__subtitle">
+                Experience fast &amp; easy online ordering on the Zomato app
+            </p>
+
+            <a href="https://www.zomato.com/mobile" class="hero__mobile-btn"
+               target="_blank" rel="noopener noreferrer">
+                Order on app
+            </a>
+
+            <div class="hero__stores">
+                <a href="https://apps.apple.com/in/app/zomato-food-delivery-dining/id434613896"
+                   class="store" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/images/icons/app store.jpg" alt="Download on App Store">
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.application.zomato&hl=en_IN"
+                   class="store" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/images/icons/google play.jpg" alt="Get it on Google Play">
+                </a>
+            </div>
+
+            <a href="#better-food" class="hero__scroll">
+                <span class="hero__scroll-text">Scroll down</span>
+                <svg class="hero__scroll-chevrons" viewBox="0 0 22 16" aria-hidden="true">
+                    <path d="M2 2l9 6 9-6" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 8.5l9 6 9-6" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- ==========================================
+             BETTER FOOD
+        ========================================== -->
+        <section class="better-food" id="better-food">
+
+            <div class="better-food__background"></div>
+
+            <div class="better-food__decorations">
+
+                <div class="better-food__curve-wrap better-food__parallax">
+                    <img src="assets/images/better-food/curve-left.svg" alt=""
+                         class="better-food__curve better-food__curve--left" aria-hidden="true">
+                </div>
+
+                <div class="better-food__curve-wrap better-food__parallax">
+                    <img src="assets/images/better-food/curve-right.svg" alt=""
+                         class="better-food__curve better-food__curve--right" aria-hidden="true">
+                </div>
+
+                <div class="better-food__burger-wrap better-food__parallax">
+                    <img src="assets/images/better-food/burger.avif" alt="Burger" class="better-food__burger">
+                </div>
+
+                <div class="better-food__pizza-wrap better-food__parallax">
+                    <img src="assets/images/better-food/pizza.avif" alt="Pizza" class="better-food__pizza">
+                </div>
+
+                <div class="better-food__momos-wrap better-food__parallax">
+                    <img src="assets/images/better-food/momos.avif" alt="Momos" class="better-food__momos">
+                </div>
+
+                <div class="better-food__mint-wrap better-food__parallax">
+                    <img src="assets/images/better-food/mint-leaves.avif" alt=""
+                         class="better-food__mint" aria-hidden="true">
+                </div>
+
+                <div class="better-food__tomato-left-wrap better-food__parallax">
+                    <img src="assets/images/better-food/left-tomato.avif" alt=""
+                         class="better-food__tomato-left" aria-hidden="true">
+                </div>
+
+                <div class="better-food__tomato-right-wrap better-food__parallax">
+                    <img src="assets/images/better-food/right-tomato.avif" alt=""
+                         class="better-food__tomato-right" aria-hidden="true">
+                </div>
+
+            </div>
+
+            <div class="container">
+
+                <div class="better-food__content">
+                    <h2 class="better-food__title">
+                        Better food for<br>more people
+                    </h2>
+                    <p class="better-food__description">
+                        For over a decade, we've enabled our customers
+                        to discover new tastes, delivered right to their doorstep.
+                    </p>
+                </div>
+
+                <div class="better-food__stats">
+
+                    <article class="better-food__stat">
+                        <div class="better-food__stat-text">
+                            <h3 class="better-food__stat-number">3,00,000+</h3>
+                            <span class="better-food__stat-label">restaurants</span>
+                        </div>
+                        <img src="assets/images/better-food/restaurants.webp" alt="Restaurants" class="better-food__stat-icon">
+                    </article>
+
+                    <span class="better-food__divider"></span>
+
+                    <article class="better-food__stat">
+                        <div class="better-food__stat-text">
+                            <h3 class="better-food__stat-number">800+</h3>
+                            <span class="better-food__stat-label">cities</span>
+                        </div>
+                        <img src="assets/images/better-food/cities.avif" alt="Cities" class="better-food__stat-icon">
+                    </article>
+
+                    <span class="better-food__divider"></span>
+
+                    <article class="better-food__stat">
+                        <div class="better-food__stat-text">
+                            <h3 class="better-food__stat-number">3 billion+</h3>
+                            <span class="better-food__stat-label">orders delivered</span>
+                        </div>
+                        <img src="assets/images/better-food/orders-delivered.avif" alt="Orders Delivered" class="better-food__stat-icon">
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             WAITING
+        ========================================== -->
+        <section class="waiting" id="waiting">
+
+            <div class="container">
+
+                <div class="waiting__content">
+                    <h2 class="waiting__title">
+                        What's waiting for you<br>on the app?
+                    </h2>
+                    <p class="waiting__description">
+                        Our app is packed with features that enable you to experience food
+                        delivery like never before
+                    </p>
+                </div>
+
+                <div class="waiting__showcase">
+
+                    <div class="waiting__column waiting__column--left">
+                        <article class="waiting__card">
+                            <img src="assets/images/waiting/healthy.avif" alt="Healthy">
+                            <span>Healthy</span>
+                        </article>
+                        <article class="waiting__card">
+                            <img src="assets/images/waiting/veg-mode.avif" alt="Veg Mode">
+                            <span>Veg Mode</span>
+                        </article>
+                        <article class="waiting__card">
+                            <img src="assets/images/waiting/party.avif" alt="Plan a Party">
+                            <span>Plan<br>a Party</span>
+                        </article>
+                        <article class="waiting__card">
+                            <img src="assets/images/waiting/gift-cards.avif" alt="Gift Cards">
+                            <span>Gift Cards</span>
+                        </article>
+                    </div>
+
+                    <div class="waiting__phone">
+                        <div class="waiting__phone-frame">
+                            <img src="assets/images/waiting/phone.avif" alt="Zomato app phone">
+                            <article class="waiting__card waiting__card--center">
+                                <img src="assets/images/waiting/schedule.avif" alt="Schedule your order">
+                                <span>Schedule<br>your order</span>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="waiting__column waiting__column--right">
+                        <article class="waiting__card">
+                            <img src="assets/images/waiting/gourmet.avif" alt="Gourmet">
+                            <span>Gourmet</span>
+                        </article>
+                        <article class="waiting__card">
+                            <img src="assets/images/waiting/offers.avif" alt="Offers">
+                            <span>Offers</span>
+                        </article>
+                        <article class="waiting__card">
+                            <img src="assets/images/waiting/food-train.avif" alt="Food on Train">
+                            <span>Food on<br>Train</span>
+                        </article>
+                        <article class="waiting__card">
+                            <img src="assets/images/waiting/collections.avif" alt="Collections">
+                            <span>Collections</span>
+                        </article>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             GOLD
+        ========================================== -->
+        <section class="gold" id="gold">
+
+            <div class="gold__wave gold__wave--top">
+                <svg viewBox="0 0 1440 180" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0,0 L1440,0 L1440,52 C1200,52 1000,180 720,180 C440,180 240,52 0,52 Z" fill="#ffffff"/>
+                </svg>
+            </div>
+
+            <img src="assets/images/gold/top-left-coin.avif"           class="gold__coin gold__coin--tl" alt="" aria-hidden="true">
+            <img src="assets/images/gold/top-right-coin.avif"          class="gold__coin gold__coin--tr" alt="" aria-hidden="true">
+            <img src="assets/images/gold/bottom-right-small-coin.avif" class="gold__coin gold__coin--br" alt="" aria-hidden="true">
+
+            <div class="container">
+                <div class="gold__content">
+
+                    <img src="assets/images/gold/zomato-logo-white.png" class="gold__zomato-logo" alt="Zomato">
+                    <img src="assets/images/gold/gold.avif"             class="gold__title"        alt="GOLD">
+
+                    <p class="gold__tagline">
+                        India's Top Savings<br>
+                        Program for Food Lovers
+                    </p>
+
+                    <p class="gold__benefits-label">★ &nbsp;GOLD BENEFITS&nbsp; ★</p>
+
+                    <div class="gold__benefits">
+
+                        <div class="gold__benefit">
+                            <div class="gold__benefit-icon-wrap">
+                                <img src="assets/images/gold/discount.png" alt="" class="gold__benefit-icon" aria-hidden="true">
+                            </div>
+                            <div class="gold__benefit-text">
+                                <strong>Free Delivery</strong>
+                                <span>At all restaurants within 7 km</span>
+                            </div>
+                        </div>
+
+                        <div class="gold__benefit">
+                            <div class="gold__benefit-icon-wrap">
+                                <img src="assets/images/gold/scooter.png" alt="" class="gold__benefit-icon" aria-hidden="true">
+                            </div>
+                            <div class="gold__benefit-text">
+                                <strong>Up to 30% extra off</strong>
+                                <span>At 20,000+ partner restaurants</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="gold__wave gold__wave--bottom">
+                <svg viewBox="0 0 1440 180" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0,180 L1440,180 L1440,128 C1200,128 1000,0 720,0 C440,0 240,128 0,128 Z" fill="#ffffff"/>
+                </svg>
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             BRANDS / ETERNAL
+        ========================================== -->
+        <section class="brands" id="brands">
+
+            <div class="container">
+
+                <div class="brands__header">
+                    <img src="assets/images/brands/eternal.avif" alt="Eternal" class="brands__title">
+                    <p class="brands__subtitle"><span>Powering India's<br>changing lifestyles</span></p>
+                </div>
+
+                <div class="brands__grid">
+
+                    <!-- Zomato -->
+                    <article class="brands__card brands__card--zomato">
+                        <div class="brands__logo-wrap">
+                            <img src="assets/images/brands/zomato.avif" alt="Zomato" class="brands__logo">
+                        </div>
+                        <h3 class="brands__name">zomato</h3>
+                        <p class="brands__desc">Get the app now to start ordering your favorite dishes!</p>
+                        <a href="https://www.zomato.com/mumbai/restaurants"
+                           class="brands__link" target="_blank" rel="noopener noreferrer">
+                            Check it out
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+                        </a>
+                    </article>
+
+                    <!-- Blinkit -->
+                    <article class="brands__card brands__card--blinkit">
+                        <div class="brands__logo-wrap">
+                            <img src="assets/images/brands/blinkit.avif" alt="Blinkit" class="brands__logo">
+                        </div>
+                        <h3 class="brands__name">blinkit</h3>
+                        <p class="brands__desc">Choose from 30,000+ products &amp; get them delivered at your doorstep</p>
+                        <a href="https://blinkit.com/"
+                           class="brands__link" target="_blank" rel="noopener noreferrer">
+                            Check it out
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+                        </a>
+                    </article>
+
+                    <!-- District -->
+                    <article class="brands__card brands__card--district">
+                        <div class="brands__logo-wrap">
+                            <img src="assets/images/brands/district.avif" alt="District by Zomato" class="brands__logo">
+                        </div>
+                        <h3 class="brands__name">district</h3>
+                        <p class="brands__desc">The best of events, movies, dining, and everything you love!</p>
+                        <a href="https://www.district.in/"
+                           class="brands__link" target="_blank" rel="noopener noreferrer">
+                            Check it out
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+                        </a>
+                    </article>
+
+                    <!-- Hyperpure -->
+                    <article class="brands__card brands__card--hyperpure">
+                        <div class="brands__logo-wrap">
+                            <img src="assets/images/brands/hyperpune.avif" alt="Hyperpure" class="brands__logo">
+                        </div>
+                        <h3 class="brands__name">hyperpure</h3>
+                        <p class="brands__desc">Offering complete supply chain solution for your restaurant</p>
+                        <a href="https://www.hyperpure.com/"
+                           class="brands__link" target="_blank" rel="noopener noreferrer">
+                            Check it out
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+                        </a>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             DOWNLOAD
+        ========================================== -->
+        <section class="download" id="download">
+            <div class="container">
+
+                <div class="download__card">
+
+                    <!-- Mobile-only phone mockup (shown on mobile via CSS) -->
+                    <img src="assets/images/responsive-mobile/image.png"
+                         alt="Zomato app on phone"
+                         class="download__phone-mobile">
+
+                    <div class="download__content">
+                        <h2 class="download__title">Download the app now!</h2>
+                        <p class="download__subtitle">
+                            Experience seamless online ordering<br>
+                            only on the Zomato app
+                        </p>
+                        <div class="download__btns">
+                            <a href="https://play.google.com/store/apps/details?id=com.application.zomato&hl=en_IN"
+                               class="download__btn" target="_blank" rel="noopener noreferrer">
+                                <img src="assets/images/download/google play.jpg" alt="Get it on Google Play">
+                            </a>
+                            <a href="https://apps.apple.com/in/app/zomato-food-delivery-dining/id434613896"
+                               class="download__btn" target="_blank" rel="noopener noreferrer">
+                                <img src="assets/images/download/app store.jpg" alt="Download on App Store">
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Desktop-only phone with QR overlay -->
+                    <div class="download__phone-wrap">
+                        <img src="assets/images/download/phone.avif" alt="Zomato app on phone" class="download__phone">
+                        <div class="download__screen">
+                            <p class="download__qr-label">Scan the QR code to<br>download the app</p>
+                            <img src="assets/images/download/qr.svg" alt="QR Code" class="download__qr">
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==========================================
+         FOOTER
+    ========================================== -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer__logo-row">
+                <a href="#" class="footer__logo-link">
+                    <img src="assets/images/footer/logo-white.png" alt="Zomato" class="footer__logo">
+                </a>
+            </div>
+
+            <div class="footer__grid">
+
+                <!-- Eternal -->
+                <div class="footer__col">
+                    <h3 class="footer__col-heading">Eternal</h3>
+                    <ul class="footer__links">
+                        <li><a href="https://www.zomato.com/" target="_blank" rel="noopener noreferrer">Zomato</a></li>
+                        <li><a href="https://blinkit.com/" target="_blank" rel="noopener noreferrer">Blinkit</a></li>
+                        <li><a href="https://www.district.in/" target="_blank" rel="noopener noreferrer">District</a></li>
+                        <li><a href="https://www.hyperpure.com/" target="_blank" rel="noopener noreferrer">Hyperpure</a></li>
+                        <li><a href="https://www.feedingindia.org/" target="_blank" rel="noopener noreferrer">Feeding India</a></li>
+                        <li><a href="https://www.eternal.com/investor-relations/" target="_blank" rel="noopener noreferrer">Investor Relations</a></li>
+                    </ul>
+                </div>
+
+                <!-- For Restaurants -->
+                <div class="footer__col">
+                    <h3 class="footer__col-heading">For Restaurants</h3>
+                    <ul class="footer__links">
+                        <li><a href="https://www.zomato.com/partner-with-us/new/" target="_blank" rel="noopener noreferrer">Partner With Us</a></li>
+                        <li><a href="https://play.google.com/store/apps/details?id=com.application.services.partner&hl=en_IN&gl=US" target="_blank" rel="noopener noreferrer">Apps For You</a></li>
+                        <li><a href="https://www.zomato.com/restaurant-expansion-consulting-services/" target="_blank" rel="noopener noreferrer">Restaurant Consulting</a></li>
+                    </ul>
+                </div>
+
+                <!-- For Delivery Partners -->
+                <div class="footer__col">
+                    <h3 class="footer__col-heading">For Delivery Partners</h3>
+                    <ul class="footer__links">
+                        <li><a href="https://www.zomato.com/deliver-food/" target="_blank" rel="noopener noreferrer">Partner With Us</a></li>
+                        <li><a href="https://play.google.com/store/apps/details?id=com.zomato.delivery&hl=en_IN&gl=US" target="_blank" rel="noopener noreferrer">Apps For You</a></li>
+                    </ul>
+                </div>
+
+                <!-- Learn More -->
+                <div class="footer__col">
+                    <h3 class="footer__col-heading">Learn More</h3>
+                    <ul class="footer__links">
+                        <li><a href="https://www.zomato.com/policies/privacy/" target="_blank" rel="noopener noreferrer">Privacy</a></li>
+                        <li><a href="https://www.zomato.com/policies/security/" target="_blank" rel="noopener noreferrer">Security</a></li>
+                        <li><a href="https://www.zomato.com/policies/terms-of-service/" target="_blank" rel="noopener noreferrer">Terms of Service</a></li>
+                        <li><a href="https://www.zomato.com/contact" target="_blank" rel="noopener noreferrer">Help &amp; Support</a></li>
+                        <li><a href="https://www.zomato.com/report-fraud" target="_blank" rel="noopener noreferrer">Report a Fraud</a></li>
+                        <li><a href="https://www.zomato.com/blog/" target="_blank" rel="noopener noreferrer">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social Links -->
+                <div class="footer__col">
+                    <h3 class="footer__col-heading">Social Links</h3>
+                    <div class="footer__socials">
+                        <a href="https://www.linkedin.com/company/zomato/?originalSubdomain=in"
+                           class="footer__social" aria-label="LinkedIn"
+                           target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://www.instagram.com/zomato/"
+                           class="footer__social" aria-label="Instagram"
+                           target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://www.youtube.com/zomato"
+                           class="footer__social" aria-label="YouTube"
+                           target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="https://www.facebook.com/zomato"
+                           class="footer__social" aria-label="Facebook"
+                           target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://x.com/zomato"
+                           class="footer__social" aria-label="X"
+                           target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                    </div>
+                    <div class="footer__store-btns">
+                        <a href="https://apps.apple.com/in/app/zomato-food-delivery-dining/id434613896"
+                           class="footer__store-btn" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/images/footer/app-store.avif" alt="Download on App Store">
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=com.application.zomato&hl=en_IN"
+                           class="footer__store-btn" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/images/footer/google-play.avif" alt="Get it on Google Play">
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr class="footer__divider">
+
+            <p class="footer__copyright">
+                By continuing past this page, you agree to our <a href="#">Terms of Service</a>,
+                <a href="#">Cookie Policy</a>, <a href="#">Privacy Policy</a> and
+                <a href="#">Content Policies</a>. All trademarks are properties of their respective owners.
+                2008-2026 &copy; Zomato&trade; Ltd. All rights reserved.
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         MOBILE STICKY BANNER
+    ========================================== -->
+    <div class="mobile-app-banner">
+        <div class="mobile-app-banner__left">
+            <img src="assets/images/brands/zomato.avif" alt="Zomato">
+            <div>
+                <h4>Online ordering and<br>much more on the app</h4>
+            </div>
+        </div>
+        <a href="https://www.zomato.com/mobile"
+           class="mobile-app-banner__button" target="_blank" rel="noopener noreferrer">
+            Order on app
+        </a>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="assets/js/scroll.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/brands.js"></script>
+    <script src="assets/js/brands-carousel.js"></script>
+    <script src="assets/js/download.js"></script>
+    <script src="assets/js/footer.js"></script>
+    <script src="assets/js/mobile-banner.js"></script>
+
+    <!-- Supabase JS Client & Config -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="auth/js/supabase.js"></script>
+
+    <!-- Authentication State Handler -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Subscribe to Auth state changes
+            supabaseClient.auth.onAuthStateChange(async (event, session) => {
+                const navAuthLinks = document.getElementById('navAuthLinks');
+                if (!navAuthLinks) return;
+
+                if (session) {
+                    // Logged in
+                    const user = session.user;
+                    let displayName = user.user_metadata?.full_name || user.user_metadata?.name || user.email;
+                    let avatarUrl = user.user_metadata?.avatar_url || 'https://lh3.googleusercontent.com/a/default-user=s96-c';
+
+                    // Try to fetch updated profile details from the profiles table
+                    try {
+                        const { data: profile, error } = await supabaseClient
+                            .from('profiles')
+                            .select('full_name, avatar_url')
+                            .eq('id', user.id)
+                            .single();
+                        
+                        if (profile && !error) {
+                            if (profile.full_name) displayName = profile.full_name;
+                            if (profile.avatar_url) avatarUrl = profile.avatar_url;
+                        }
+                    } catch (e) {
+                        console.error("Error fetching user profile:", e);
+                    }
+
+                    navAuthLinks.innerHTML = `
+                        <div class="nav-user">
+                            <img src="${avatarUrl}" alt="${displayName}">
+                            <span>Hi, ${displayName}</span>
+                        </div>
+                        <button class="nav-logout-btn" id="logoutBtn">Log out</button>
+                    `;
+
+                    document.getElementById('logoutBtn')?.addEventListener('click', async () => {
+                        await supabaseClient.auth.signOut();
+                        window.location.reload();
+                    });
+                } else {
+                    // Logged out
+                    navAuthLinks.innerHTML = `
+                        <a href="auth/login.html" class="top-bar-link">Log in</a>
+                        <a href="auth/login.html?signup=true" class="top-bar-link top-bar-link--signup">Sign up</a>
+                    `;
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
