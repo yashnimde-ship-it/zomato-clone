@@ -15,7 +15,7 @@ A responsive recreation of the Zomato landing page, built with **plain HTML, CSS
 - **Authentication** (`auth/login.html`) with Supabase:
   - Email and password sign-up and log-in
   - Google OAuth sign-in
-  - Password reset email (the `auth/reset-password.html` page it links to is not built yet)
+  - Password reset by email, finished on `auth/reset-password.html`
   - A `profiles` table protected by Row Level Security
 - The navbar updates when you log in or out
 
